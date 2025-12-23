@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>All PDFs</title>
+</head>
+<body>
+  <h2>Generated PDFs</h2>
+  <ul>
+    <% files.forEach(file => { %>
+      <li>
+        <a href="/pdfs/<%= file %>" target="_blank"><%= file %></a>
+      </li>
+    <% }) %>
+  </ul>
+</body>
+</html>
